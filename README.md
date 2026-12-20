@@ -6,7 +6,7 @@ I build privacy-first, browser-local developer, SEO, PDF, and business tools alo
 
 - **[2026 Verified 500 Paid Micro-SaaS & Extensions Database](https://windseed.app/niche-database?from=gh-profile)** — Live pricing pages, billing models, starting prices, backlinks & traffic signals. Interactive 25-row free preview + open 30-row MIT sample repo: [`verified-paid-micro-saas-2026`](https://github.com/WooodHead/verified-paid-micro-saas-2026).
 - **[2026 Verified 300 Paid Chrome Extensions & US Paid iOS Apps](https://windseed.app/app-niches-database?from=gh-profile)** — 150 paid/IAP Chrome extensions + 150 US paid non-game iOS apps, highlighting 60 under-4.2★ high-demand gaps. Open 30-row MIT sample repo: [`paid-chrome-extensions-ios-apps-2026`](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026).
-- **[WindSeed All-Access Pro ($9 Early-Bird Lifetime Pass)](https://windseed.app/pricing?from=gh-profile)** — One-time payment (no subscriptions) unlocking BOTH full 2026 CSV/JSON databases plus clean Pro exports across 35+ browser-local web tools and paid WindSeed extensions.
+- **[WindSeed All-Access Pro ($19/mo or $74.25/yr)](https://windseed.app/pricing?from=gh-profile)** — Unlocks BOTH full 2026 CSV/JSON databases ($12 one-time standalone each) plus clean Pro exports across 128 browser-local web tools and paid WindSeed extensions.
 
 ## Live Developer & SaaS Utilities
 
