@@ -24,3 +24,5 @@ I build privacy-first, browser-local developer, SEO, PDF, and business tools alo
 - [`cursor-export`](https://github.com/WooodHead/cursor-export) — Export Cursor chat sessions to Markdown / JSON
 - [`verified-paid-micro-saas-2026`](https://github.com/WooodHead/verified-paid-micro-saas-2026) — 30-row MIT sample CSV/JSON + zero-dependency Python analyzer
 - [`paid-chrome-extensions-ios-apps-2026`](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026) — 30-row MIT sample CSV/JSON + gap-finder script
+- **[Public REST API Rate Limits & Free Tiers (2026 Dataset)](https://github.com/WooodHead/public-rest-api-rate-limits-free-tiers-2026-dataset)** — 143 verified public REST APIs (auth, CORS, rate limits, quotas) powering [RestAtlas](https://restatlas.windseed.app/).
+- **[B2B SaaS Affiliate Programs & Commission Rates (2026 Dataset)](https://github.com/WooodHead/saas-affiliate-programs-commission-rates-2026-dataset)** — 154 verified recurring SaaS affiliate programs powering [AffLedger](https://affledger.windseed.app/).
